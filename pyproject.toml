@@ -13,7 +13,7 @@ dependencies = [
     "inflection==0.6.1",
     "markdown==3.11.4",
     "psycopg[binary]==3.3.10",
-    "pygments==2.21.0",
+    "pygments==2.21.1",
     "pyyaml==6.0.5",
     "whitenoise==6.12.0",
 ]
